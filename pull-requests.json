@@ -10,6 +10,17 @@
       "fileSize": "12 KB",
       "requiresArgs": false,
       "gameId": 142823291
+    },
+    {
+      "author": "morefein",
+      "fileName": "prison-life-bodyguard.lua",
+      "githubRepo": "formidy/Plugins",
+      "downloadUrl": "https://raw.githubusercontent.com/formidy/Plugins/refs/heads/main/prison-life-bodyguard.lua",
+      "featured": false,
+      "lastUpdated": "2026-12-13",
+      "fileSize": "35 KB",
+      "requiresArgs": false,
+      "gameId": 73885730
     }
   ],
  
